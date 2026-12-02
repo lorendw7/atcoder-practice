@@ -24,6 +24,10 @@ Updated 2026-10-23.
 | Current topic | DP B completed with guided correction | DP C next; independently rewrite DP A and DP B |
 | Error signal | Two CE submissions before DP A AC | Compile and run samples locally before every submission |
 
+### Interview-preparation block (2026-12-02 onward)
+
+Until the interview is over, practice follows the [interview-preparation block](../docs/training-plan.md#interview-preparation-block-from-2026-12-02): one task per day, 25-30 minutes, explained aloud in English. Record each task in the practice table above, with the assistance level, the first verdict, and whether it was finished within 30 minutes. The seven sessions below resume after the interview.
+
 ### Next seven sessions
 
 1. Solve DP C using a day/activity state.

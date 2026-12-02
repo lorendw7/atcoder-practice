@@ -106,6 +106,46 @@ This sequence starts from the current evidence rather than jumping directly to a
 
 If DP A or ABC088D cannot yet be reproduced independently, repeat with a related easier task before proceeding. If the virtual contest reveals slower A-C implementation, pause the DP sequence for one week and repair that bottleneck.
 
+## Interview-preparation block (from 2026-12-02)
+
+For about ten days before a job interview, practice time is limited to **one task per day, 25-30 minutes**. This block replaces the "Next two weeks" sequence above until the interview is over. The blue-rating plan then resumes from DP C and the pending rewrites.
+
+The goal of this block is different from contest practice: solve an easy-to-medium task **while explaining it aloud in English**, as in a live-coding interview. Speed in a full contest is not the goal here.
+
+### Routine (25-30 minutes, speaking English throughout)
+
+1. **2 min**: restate the task and the constraints in English.
+2. **3 min**: work through a small example by hand and list edge cases.
+3. **3 min**: say the brute-force approach and its complexity, then the better approach. This replaces the four written lines of the problem-attempt protocol.
+4. **12 min**: write the code and say what each part does.
+5. **5 min**: trace the sample by hand, then run `cp.cmd test`.
+6. **1 min**: state the final time and space complexity.
+
+Submit once, after the local samples pass. Record the first verdict, whether the task was finished within 30 minutes, and where the explanation stalled. The assistance labels (independent / hint / editorial) still apply.
+
+### Tasks
+
+Each task practises one data structure or technique that is common in interview questions.
+
+| Day | Task | Technique | Note |
+| ---: | --- | --- | --- |
+| 1 | [ABC164C - gacha](https://atcoder.jp/contests/abc164/tasks/abc164_c) | Hash set | Warm-up: learn the routine itself |
+| 2 | [ABC394D - Colorful Bracket Sequence](https://atcoder.jp/contests/abc394/tasks/abc394_d) | Stack | Matching brackets |
+| 3 | [ABC158D - String Formation](https://atcoder.jp/contests/abc158/tasks/abc158_d) | Deque, lazy flag | Avoid an O(N) reversal per query |
+| 4 | [ABC229D - Longest X](https://atcoder.jp/contests/abc229/tasks/abc229_d) | Sliding window | State the window invariant aloud |
+| 5 | Reimplement [ABC088D](https://atcoder.jp/contests/abc088/tasks/abc088_d) | BFS on a grid | Blank file; this also clears an item in the review queue |
+| 6 | [ABC141D - Powerful Discount Tickets](https://atcoder.jp/contests/abc141/tasks/abc141_d) | Priority queue | Explain why the greedy choice is correct |
+| 7 | [KEYENCE 2020 B - Robot Arms](https://atcoder.jp/contests/keyence2020/tasks/keyence2020_b) | Greedy on intervals | Sort by right end and explain why |
+| 8 | [ABC122C - GeT AC](https://atcoder.jp/contests/abc122/tasks/abc122_c) | Prefix sums | Explain the off-by-one choice |
+| 9 | [DP C - Vacation](https://atcoder.jp/contests/dp/tasks/dp_c) | Dynamic programming | The next task in the blue-rating plan |
+| 10 | One unfamiliar C/D task chosen by the coach, plus one design task written as a C++ class with methods | Mixed | Mock interview; practise the function/class format used in interviews |
+
+Spare tasks, if a day's task is too easy: [ABC124D - Handstand](https://atcoder.jp/contests/abc124/tasks/abc124_d) (two pointers), [ABC137D - Summer Vacation](https://atcoder.jp/contests/abc137/tasks/abc137_d) (greedy with a heap), [ABC131D - Megalomania](https://atcoder.jp/contests/abc131/tasks/abc131_d) (deadlines), [ABC085C - Otoshidama](https://atcoder.jp/contests/abc085/tasks/abc085_c) (enumeration bounds), [ABC007C - 幅優先探索](https://atcoder.jp/contests/abc007/tasks/abc007_3) (BFS).
+
+### Format difference
+
+AtCoder reads from standard input and prints to standard output. Interview tasks usually give a function signature or ask for a class. On days 9 and 10, also write the core logic as a function that takes arguments and returns a value, and keep `main` only for reading input.
+
 ## Four-week review
 
 Every four weeks, record:

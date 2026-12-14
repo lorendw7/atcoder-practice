@@ -6,11 +6,19 @@
 **/__pycache__/
 **/*.py[cod]
 
-# Editor- and extension-specific state. Portable source and tooling are tracked.
-.vscode/
+# Editor state. The shared VS Code project settings are tracked.
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
 *.code-workspace
-!/atcoder-practice.code-workspace
 **/.cph/
+
+# The single working folder is overwritten by every `cp.cmd new`; results go in notes/progress.md.
+/current/
+# Browser imports land in the repository root as flat files; use `cp.cmd new` instead.
+/*.cpp
 
 # Downloaded sample cases are reproducible from problem.json.
 **/test/

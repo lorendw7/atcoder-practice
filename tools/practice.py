@@ -13,6 +13,8 @@ import tempfile
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
+# Every problem is solved in this one folder; `new` empties it first.
+CURRENT = ROOT / 'current'
 
 
 def run(args, **kwargs):
@@ -122,17 +124,22 @@ def new_problem(url):
     if parsed.scheme != 'https' or parsed.netloc != 'atcoder.jp' or not match:
         raise ValueError('Use an https://atcoder.jp/contests/CONTEST/tasks/TASK URL.')
     contest, task = match.groups()
-    label = task[len(contest) + 1:] if task.startswith(contest + '_') else task
-    folder = ROOT / 'contests' / contest / label
-    folder.mkdir(parents=True, exist_ok=True)
+    url = f'https://atcoder.jp/contests/{contest}/tasks/{task}'
+    folder = CURRENT
     source = folder / 'main.cpp'
-    if not source.exists():
+    if metadata(source).get('url') == url:
+        # Same problem again: keep the code written so far and only refresh samples.
+        print(f'Already the current problem; keeping {source}', flush=True)
+    else:
+        if folder.exists():
+            previous = metadata(source).get('url', 'an unnamed problem')
+            print(f'Removing the previous problem ({previous}) from {folder}', flush=True)
+            shutil.rmtree(folder)
+        folder.mkdir()
         shutil.copy2(ROOT / 'templates/main.cpp', source)
-    info = folder / 'problem.json'
-    if not info.exists():
-        info.write_text(json.dumps(dict(contest=contest, task=task,
-                        url=f'https://atcoder.jp/contests/{contest}/tasks/{task}'), indent=2) + '\n',
-                        encoding='utf-8')
+        (folder / 'problem.json').write_text(
+            json.dumps(dict(contest=contest, task=task, url=url), indent=2) + '\n',
+            encoding='utf-8')
     print(f'Source: {source}', flush=True)
     download(source)
 
@@ -151,10 +158,11 @@ def build(source, debug=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    sub.add_parser('new', help='Create a task and download public samples').add_argument('url')
+    sub.add_parser('new', help='Replace current/ with a new task and its public samples').add_argument('url')
     for name in ('download', 'cph', 'build', 'run', 'test'):
         cmd = sub.add_parser(name)
-        cmd.add_argument('source', help='Path to main.cpp')
+        cmd.add_argument('source', nargs='?', default=str(CURRENT / 'main.cpp'),
+                         help='Path to the .cpp file (default: current/main.cpp)')
         if name in ('build', 'run', 'test'):
             cmd.add_argument('--debug', action='store_true')
         if name == 'test':

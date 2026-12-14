@@ -1,0 +1,33 @@
+{
+  "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+  "C_Cpp.default.compilerArgs": [
+    "-Wall",
+    "-Wextra",
+    "-Wshadow"
+  ],
+  "C_Cpp.clang_format_style": "{ BasedOnStyle: Google, IndentWidth: 4 }",
+  "[cpp]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4
+  },
+  "editor.inlineSuggest.enabled": false,
+  "files.encoding": "utf8",
+  "files.insertFinalNewline": true,
+  "files.exclude": {
+    "**/*.exe": true,
+    "**/.cph": true
+  },
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\msys64\\ucrt64\\bin;${env:PATH}"
+  },
+  "cph.general.defaultLanguage": "cpp",
+  "cph.general.defaultLanguageTemplateFileLocation": "D:/CS/Code/atcoder-practice/templates/main.cpp",
+  "cph.general.saveLocation": "",
+  "cph.general.useShortAtCoderName": true,
+  "cph.general.timeOut": 3000,
+  "cph.language.cpp.Command": "D:/CS/Code/atcoder-practice/tools/cph-gpp-wrapper.exe",
+  "cph.language.cpp.Args": "-std=c++20 -O2 -Wall -Wextra -Wshadow -static"
+}

@@ -148,7 +148,95 @@ Spare tasks, if a day's task is too easy: [ABC124D - Handstand](https://atcoder.
 
 AtCoder reads from standard input and prints to standard output. Interview tasks usually give a function signature or ask for a class. On days 9 and 10, also write the core logic as a function that takes arguments and returns a value, and keep `main` only for reading input.
 
+## LeetCode block (from 2026-12-15)
+
+Replaces the coding-test block below until a company actually sends a test or an interview. **AtCoder is paused.** If PFN's document screening passes, switch to the coding-test block's week 5 timed sets (read standard input, print standard output) for the days before the test.
+
+Why LeetCode only: Mercari's HackerRank, ONE CAREER's test (reported as LeetCode Medium), live coding interviews in Japan and China all use the function or class format. Most tasks below are from LeetCode's Top 100 Liked list (力扣热题 100 on the Chinese site), a common interview-prep set.
+
+### Daily routine (about 85 minutes; minimum 60)
+
+| Slot | Time cap | Work |
+| --- | ---: | --- |
+| 1 | 25 min | The day's first task |
+| 2 | 35 min (45 for a Hard) | The day's second task |
+| 3 | 25 min | A blank-file rewrite of a task that needed a hint 2-3 days earlier; if none is due, the next task on the spare list |
+
+- **Language: C++** in LeetCode's editor, with AI and autocomplete off. On days marked (+Py), write the accepted slot-1 solution again in Python, 10 minutes at most, for China interviews whose job posts ask for Python.
+- Speak in English while solving, using the six steps of the interview routine: restate, small example and edge cases, brute force then better, code, trace, complexity.
+- Before submitting, add two edge-case inputs of your own in the custom test box.
+- Hint rule: an honest attempt up to the time cap, then one hint, then the solution. A task that needed either goes on the rewrite queue.
+- Busy day: slots 1 and 2 only. Never two days with nothing.
+- **Sunday check**: slots 1 and 2 timed, no hints during the timer. Record the times.
+- Record every task in `notes/progress.md` with assistance level, first verdict and time.
+
+### Daily tasks
+
+**Week 1 (Dec 15-20): hashing, sliding window, BFS, heap, stack**
+
+| Day | Slot 1 | Slot 2 | Topic |
+| --- | --- | --- | --- |
+| Tue 12/15 (+Py) | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Sliding window |
+| Wed 12/16 | [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | [79. Word Search](https://leetcode.com/problems/word-search/) | Grid BFS and DFS |
+| Thu 12/17 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Heap |
+| Fri 12/18 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | [763. Partition Labels](https://leetcode.com/problems/partition-labels/) | Sort, then greedy over intervals |
+| Sat 12/19 (+Py) | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Prefix sums |
+| Sun 12/20, check | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | [394. Decode String](https://leetcode.com/problems/decode-string/) | Stack; both timed |
+
+**Week 2 (Dec 21-27): binary search, two pointers, DP**
+
+| Day | Slot 1 | Slot 2 | Topic |
+| --- | --- | --- | --- |
+| Mon 12/21 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Binary search |
+| Tue 12/22 (+Py) | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Binary search on the answer |
+| Wed 12/23 | [15. 3Sum](https://leetcode.com/problems/3sum/) | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two pointers |
+| Thu 12/24 | [198. House Robber](https://leetcode.com/problems/house-robber/) | [139. Word Break](https://leetcode.com/problems/word-break/) | DP state and transition |
+| Fri 12/25 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Knapsack |
+| Sat 12/26 (+Py) | [322. Coin Change](https://leetcode.com/problems/coin-change/) | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | DP |
+| Sun 12/27, check | [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | [72. Edit Distance](https://leetcode.com/problems/edit-distance/) | Two-dimensional DP; both timed |
+
+**Week 3 (Dec 28-Jan 3): trees and graphs. New Year days may be light: slots 1 and 2 only**
+
+| Day | Slot 1 | Slot 2 | Topic |
+| --- | --- | --- | --- |
+| Mon 12/28 | [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Tree DFS |
+| Tue 12/29 (+Py) | [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Union-find; BST |
+| Wed 12/30 | [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/) | [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Union-find; tree BFS |
+| Thu 12/31 | [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Dijkstra; building a tree |
+| Fri 1/1 | [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Multi-source BFS; trie |
+| Sat 1/2 (+Py) | [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | [437. Path Sum III](https://leetcode.com/problems/path-sum-iii/) | Topological sort; prefix sums on a tree |
+| Sun 1/3, check | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Trees; both timed |
+
+**Week 4 (Jan 4-10): backtracking, linked lists, design**
+
+| Day | Slot 1 | Slot 2 | Topic |
+| --- | --- | --- | --- |
+| Mon 1/4 | [39. Combination Sum](https://leetcode.com/problems/combination-sum/) | [46. Permutations](https://leetcode.com/problems/permutations/) | Backtracking |
+| Tue 1/5 (+Py) | [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Grid DP; backtracking |
+| Wed 1/6 | [204. Count Primes](https://leetcode.com/problems/count-primes/) | [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Sieve; backtracking |
+| Thu 1/7 | [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Class design; fast and slow pointers |
+| Fri 1/8 | [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Heap or quickselect; linked list |
+| Sat 1/9 (+Py) | [78. Subsets](https://leetcode.com/problems/subsets/) | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Subsets; linked list |
+| Sun 1/10, check | [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | [148. Sort List](https://leetcode.com/problems/sort-list/) | Mixed; both timed |
+
+**Week 5 (Jan 11-16): mock tests. A mock test is three unseen tasks in one 60-minute sitting, the format reported for Mercari's HackerRank. Upsolve what is left the next day in slot 3**
+
+| Day | Slot 1 | Slot 2 | Topic |
+| --- | --- | --- | --- |
+| Mon 1/11 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Mock test, 60 min: [189. Rotate Array](https://leetcode.com/problems/rotate-array/), [31. Next Permutation](https://leetcode.com/problems/next-permutation/), [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Mock test |
+| Tue 1/12 (+Py) | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Prefix and suffix; two pointers |
+| Wed 1/13 | [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/) | DP; greedy |
+| Thu 1/14 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Mock test, 60 min: [48. Rotate Image](https://leetcode.com/problems/rotate-image/), [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/), [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Mock test |
+| Fri 1/15 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Binary search; monotonic stack |
+| Sat 1/16 (+Py) | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Linked list |
+
+Spare list for slot 3, easiest first (all from the Top 100 Liked list): [1. Two Sum](https://leetcode.com/problems/two-sum/), [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/), [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/), [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/), [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/), [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/), [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/), [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/), [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/), [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/), [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/), [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/), [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/), [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/), [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/), [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/), [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/), [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/), [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/), [136. Single Number](https://leetcode.com/problems/single-number/), [169. Majority Element](https://leetcode.com/problems/majority-element/), [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/), [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/), [55. Jump Game](https://leetcode.com/problems/jump-game/), [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/), [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/), [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/), [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/), [239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/), [41. First Missing Positive](https://leetcode.com/problems/first-missing-positive/), [76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/), [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/), [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/), [51. N-Queens](https://leetcode.com/problems/n-queens/), [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/).
+
+After 1/16, keep the same routine on the spare list until a test date is known.
+
 ## Coding-test block (2026-12-14 to the PFN test, about mid-January 2027)
+
+**Paused on 2026-12-15** in favour of the LeetCode block above. Kept for the days before a PFN test.
 
 This block replaces the interview-preparation block. It prepares for three online tests at once: the Preferred Networks (PFN) new-graduate coding test, Mercari's HackerRank assessment, and Amazon's online assessment, if those applications move forward.
 

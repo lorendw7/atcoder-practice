@@ -25,9 +25,13 @@ Updated 2026-10-23.
 | Current topic | DP B completed with guided correction | DP C next; independently rewrite DP A and DP B |
 | Error signal | Two CE submissions before DP A AC | Compile and run samples locally before every submission |
 
-### Coding-test block (2026-12-14 onward)
+### LeetCode block (2026-12-15 onward)
 
-Practice now follows the [coding-test block](../docs/training-plan.md#coding-test-block-2026-12-14-to-the-pfn-test-about-mid-january-2027), which prepares for the PFN, Mercari and Amazon online tests. This block is problem practice only, with no contests, and every task is chosen in the plan. Each day has two or three tasks: a warm-up (an AtCoder C, or a LeetCode Medium on Tuesday, Thursday and Saturday), the day's topic task, and a rewrite or pair task. Sunday is the weekly check: two unseen tasks on the week's techniques, timed. Record each task in the practice table with its assistance level, first verdict and time taken (write `warm-up`, `LeetCode`, `topic`, `pair`, `rewrite` or `check` in the Takeaway column). LeetCode tasks go in the same table, with the LeetCode link and the verdict LeetCode gives.
+Practice now follows the [LeetCode block](../docs/training-plan.md#leetcode-block-from-2026-12-15): three LeetCode tasks a day in C++, AtCoder paused. Record each LeetCode task in the practice table with its link, assistance level, LeetCode's verdict and time taken. The AtCoder rewrite queue below waits until AtCoder resumes.
+
+### Coding-test block (2026-12-14 to 12-15, paused)
+
+Practice followed the [coding-test block](../docs/training-plan.md#coding-test-block-2026-12-14-to-the-pfn-test-about-mid-january-2027), which prepares for the PFN, Mercari and Amazon online tests. This block is problem practice only, with no contests, and every task is chosen in the plan. Each day has two or three tasks: a warm-up (an AtCoder C, or a LeetCode Medium on Tuesday, Thursday and Saturday), the day's topic task, and a rewrite or pair task. Sunday is the weekly check: two unseen tasks on the week's techniques, timed. Record each task in the practice table with its assistance level, first verdict and time taken (write `warm-up`, `LeetCode`, `topic`, `pair`, `rewrite` or `check` in the Takeaway column). LeetCode tasks go in the same table, with the LeetCode link and the verdict LeetCode gives.
 
 Rewrite queue (blank-file rewrite due 2-3 days after an assisted solve; remove a task once it is rewritten independently):
 

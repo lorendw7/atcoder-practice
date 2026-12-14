@@ -108,6 +108,8 @@ If DP A or ABC088D cannot yet be reproduced independently, repeat with a related
 
 ## Interview-preparation block (from 2026-12-02)
 
+**Replaced on 2026-12-15 by the coding-test block below**; days 3-8 moved into its week 1.
+
 For about ten days before a job interview, practice time is limited to **one task per day, 25-30 minutes**. This block replaces the "Next two weeks" sequence above until the interview is over. The blue-rating plan then resumes from DP C and the pending rewrites.
 
 The goal of this block is different from contest practice: solve an easy-to-medium task **while explaining it aloud in English**, as in a live-coding interview. Speed in a full contest is not the goal here.
@@ -145,6 +147,130 @@ Spare tasks, if a day's task is too easy: [ABC124D - Handstand](https://atcoder.
 ### Format difference
 
 AtCoder reads from standard input and prints to standard output. Interview tasks usually give a function signature or ask for a class. On days 9 and 10, also write the core logic as a function that takes arguments and returns a value, and keep `main` only for reading input.
+
+## Coding-test block (2026-12-15 to the PFN test, about mid-January 2027)
+
+This block replaces the interview-preparation block. It prepares for three online tests at once: the Preferred Networks (PFN) new-graduate coding test, Mercari's HackerRank assessment, and Amazon's online assessment, if those applications move forward.
+
+### What the PFN test looks like (third-party reports, not official)
+
+- It runs on Track, an online judge: read standard input, print standard output, choose the language.
+- Past reports put the difficulty at about AtCoder light blue to blue (difficulty 1200-1999), and one report included Git knowledge questions.
+- The test comes after document screening, which can take up to a month from the 2026-12-14 application. If screening passes early, jump to week 5 at once.
+
+### Honest target
+
+Most solved tasks so far were guided, so reaching blue-level difficulty in a month is not realistic. The realistic target is to **score on every easier problem in the test**: solve unfamiliar ABC C tasks independently in about 20 minutes and D tasks in about 40 minutes, and recognise the standard techniques below from the constraints.
+
+### Time: two or three tasks a day, no contests
+
+This block is problem practice only: no live or virtual contests. Every task is chosen in advance in the tables below. Each day has three slots. Slots 1 and 2 are the minimum (two tasks, about 65 minutes); slot 3 makes a full day (three tasks, about 95 minutes). Mercari's HackerRank and Amazon's online assessment are also timed algorithm tests, so this practice serves all three; HENNGE preparation shares the rest of the day.
+
+| Slot | Time cap | Work | Why |
+| --- | ---: | --- | --- |
+| 1. Warm-up | 20-25 min | Mon, Wed, Fri, Sun: an AtCoder ABC C (difficulty about 400-800) outside the week's topic. Tue, Thu, Sat: a LeetCode Medium on the week's topic | AtCoder C trains reading and implementation speed (the test target is "C in about 20 minutes"); LeetCode trains the function and class format used by Mercari's HackerRank, Amazon's online assessment and live interviews |
+| 2. Topic task | 45 min | The day's topic task | Learns one standard technique |
+| 3. Pair or rewrite | 30 min | A blank-file rewrite of a task that was assisted 2-3 days earlier; if no rewrite is due, the day's pair task | A second task on the same idea makes it stick; rewrites turn guided solutions into independent ones |
+
+LeetCode tasks: solve in LeetCode's own editor in C++, inside the given `class Solution` (or the class to design), with a 25-minute cap. Do not write `main` or read input. Before submitting, write two edge-case inputs of your own in the custom test box. All the LeetCode tasks below are free (no Premium needed).
+
+Rules that keep the extra volume useful:
+
+- **Slot order is priority order.** On a busy day, drop slot 3, never slot 2. A rewrite that is due beats the pair task.
+- Use the problem-attempt protocol above: four written lines before coding, then 25 minutes of honest attempt before a hint (45 minutes for the topic task). Stopping a warm-up at 20 minutes is fine; write down where it stalled and finish it as slot 3.
+- Count only independent solves as progress. If two days in a row the topic task needs the editorial, stop adding new topics: spend the next day on rewrites and the pair task.
+- Saturday also clears every rewrite that is due before the pair task.
+- **Sunday is the weekly check** instead of a contest: the warm-up, then two unseen tasks that use the week's techniques. The tables do not say which technique each one needs; working that out from the constraints is the point. Time each one (20 minutes for a C, 40 for a D), do not take hints during the timer, and record the times: they replace contest results as the progress measure.
+
+That gives about 19-21 tasks a week.
+
+### Daily plan
+
+All problems are chosen. Difficulty is the [AtCoder Problems](https://kenkoooo.com/atcoder/) estimate. "Pair" is the slot-3 task when no rewrite is due. If a task on the list has already been solved, replace it with the next spare task at the end of this section.
+
+**Week 1 (Dec 15-21): interview-common data structures**
+
+| Day | Warm-up (slot 1) | Topic task (slot 2) | Pair task (slot 3) | Technique |
+| --- | --- | --- | --- | --- |
+| Mon 12/15 | [ABC086C - Traveling](https://atcoder.jp/contests/abc086/tasks/arc089_a) (397) | [ABC158D - String Formation](https://atcoder.jp/contests/abc158/tasks/abc158_d) (610) | [ABC066C - pushpush](https://atcoder.jp/contests/abc066/tasks/arc077_a) (552) | Deque, lazy reversal flag |
+| Tue 12/16 | LeetCode [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [ABC229D - Longest X](https://atcoder.jp/contests/abc229/tasks/abc229_d) (745) | [ABC124D - Handstand](https://atcoder.jp/contests/abc124/tasks/abc124_d) (1138) | Sliding window; say the invariant aloud |
+| Wed 12/17 | [ABC085C - Otoshidama](https://atcoder.jp/contests/abc085/tasks/abc085_c) (584) | [ABC088D - Grid Repainting](https://atcoder.jp/contests/abc088/tasks/abc088_d) (999), blank-file rewrite | [ABC007C - 幅優先探索](https://atcoder.jp/contests/abc007/tasks/abc007_3) (1024) | BFS on a grid |
+| Thu 12/18 | LeetCode [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [ABC141D - Powerful Discount Tickets](https://atcoder.jp/contests/abc141/tasks/abc141_d) (823) | [ABC137D - Summer Vacation](https://atcoder.jp/contests/abc137/tasks/abc137_d) (1313) | Priority queue, greedy |
+| Fri 12/19 | [ABC116C - Grand Garden](https://atcoder.jp/contests/abc116/tasks/abc116_c) (542) | [ABC131D - Megalomania](https://atcoder.jp/contests/abc131/tasks/abc131_d) (588) | [KEYENCE 2020 B - Robot Arms](https://atcoder.jp/contests/keyence2020/tasks/keyence2020_b) (889) | Sort, then greedy; explain the exchange argument |
+| Sat 12/20 | LeetCode [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | [ABC122C - GeT AC](https://atcoder.jp/contests/abc122/tasks/abc122_c) (700) | [ABC125C - GCD on Blackboard](https://atcoder.jp/contests/abc125/tasks/abc125_c) (1197) | Prefix sums, prefix/suffix arrays |
+| Sun 12/21 | [ABC150C - Count Order](https://atcoder.jp/contests/abc150/tasks/abc150_c) (422) | Check: [ABC247D - Cylinder](https://atcoder.jp/contests/abc247/tasks/abc247_d) (468) | Check: [ABC168D - .. (Double Dots)](https://atcoder.jp/contests/abc168/tasks/abc168_d) (804) | Weekly check, technique not given |
+
+**Week 2 (Dec 22-28): binary search, two pointers, DP**
+
+| Day | Warm-up (slot 1) | Topic task (slot 2) | Pair task (slot 3) | Technique |
+| --- | --- | --- | --- | --- |
+| Mon 12/22 | [ABC133C - Remainder Minimization 2019](https://atcoder.jp/contests/abc133/tasks/abc133_c) (592) | [ABC146C - Buy an Integer](https://atcoder.jp/contests/abc146/tasks/abc146_c) (741) | [ABC077C - Snuke Festival](https://atcoder.jp/contests/abc077/tasks/arc084_a) (1096) | Binary search, `lower_bound` |
+| Tue 12/23 | LeetCode [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | [ABC312C - Invisible Hand](https://atcoder.jp/contests/abc312/tasks/abc312_c) (727) | [ABC174E - Logs](https://atcoder.jp/contests/abc174/tasks/abc174_e) (1227) | Binary search on the answer |
+| Wed 12/24 | [ABC118C - Monsters Battle Royale](https://atcoder.jp/contests/abc118/tasks/abc118_c) (646) | [ABC130D - Enough Array](https://atcoder.jp/contests/abc130/tasks/abc130_d) (865) | [ABC098D - Xor Sum 2](https://atcoder.jp/contests/abc098/tasks/arc098_b) (1404) | Two pointers |
+| Thu 12/25 | LeetCode [198. House Robber](https://leetcode.com/problems/house-robber/) | [DP C - Vacation](https://atcoder.jp/contests/dp/tasks/dp_c) | Rewrite [DP A](https://atcoder.jp/contests/dp/tasks/dp_a) and [DP B](https://atcoder.jp/contests/dp/tasks/dp_b) from a blank file | DP state and transition |
+| Fri 12/26 | [ABC129C - Typical Stairs](https://atcoder.jp/contests/abc129/tasks/abc129_c) (796) | [DP D - Knapsack 1](https://atcoder.jp/contests/dp/tasks/dp_d) | [DP H - Grid 1](https://atcoder.jp/contests/dp/tasks/dp_h) | 0/1 knapsack, grid DP |
+| Sat 12/27 | LeetCode [322. Coin Change](https://leetcode.com/problems/coin-change/) | [DP E - Knapsack 2](https://atcoder.jp/contests/dp/tasks/dp_e) | [ABC153E - Crested Ibis vs Monster](https://atcoder.jp/contests/abc153/tasks/abc153_e) (1015) | Choose the DP axis from the constraints; reusable items |
+| Sun 12/28 | [ABC259C - XX to XXX](https://atcoder.jp/contests/abc259/tasks/abc259_c) (451) | Check: [ABC205D - Kth Excluded](https://atcoder.jp/contests/abc205/tasks/abc205_d) (713) | Check: [ABC232D - Weak Takahashi](https://atcoder.jp/contests/abc232/tasks/abc232_d) (539) | Weekly check, technique not given |
+
+**Week 3 (Dec 29-Jan 4): graphs.** New Year days may be light: on those days do slots 1 and 2 only.
+
+| Day | Warm-up (slot 1) | Topic task (slot 2) | Pair task (slot 3) | Technique |
+| --- | --- | --- | --- | --- |
+| Mon 12/29 | [ABC204C - Tour](https://atcoder.jp/contests/abc204/tasks/abc204_c) (629) | [ABC138D - Ki](https://atcoder.jp/contests/abc138/tasks/abc138_d) (920) | [ABC126D - Even Relation](https://atcoder.jp/contests/abc126/tasks/abc126_d) (1279) | Graph and tree DFS |
+| Tue 12/30 | LeetCode [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | [ATC001 B - Union Find](https://atcoder.jp/contests/atc001/tasks/unionfind_a) | [ABC177D - Friends](https://atcoder.jp/contests/abc177/tasks/abc177_d) (732) | Union-find (DSU) with sizes |
+| Wed 12/31 | [ABC277C - Ladder Takahashi](https://atcoder.jp/contests/abc277/tasks/abc277_c) (540) | [ABC157D - Friend Suggestions](https://atcoder.jp/contests/abc157/tasks/abc157_d) (1208) | [ABC120D - Decayed Bridges](https://atcoder.jp/contests/abc120/tasks/abc120_d) (1355) | DSU; process the edges in reverse |
+| Thu 1/1 | LeetCode [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | [ABC340D - Super Takahashi Bros.](https://atcoder.jp/contests/abc340/tasks/abc340_d) (784) | [ABC191E - Come Back Quickly](https://atcoder.jp/contests/abc191/tasks/abc191_e) (1323) | Dijkstra |
+| Fri 1/2 | [ABC241C - Connect 6](https://atcoder.jp/contests/abc241/tasks/abc241_c) (664) | [ABC223D - Restricted Permutation](https://atcoder.jp/contests/abc223/tasks/abc223_d) (1069) | [DP G - Longest Path](https://atcoder.jp/contests/dp/tasks/dp_g) | Topological sort, DP on a DAG |
+| Sat 1/3 | LeetCode [207. Course Schedule](https://leetcode.com/problems/course-schedule/) | [ABC211D - Number of Shortest paths](https://atcoder.jp/contests/abc211/tasks/abc211_d) (755) | [ABC151D - Maze Master](https://atcoder.jp/contests/abc151/tasks/abc151_d) (959) | BFS with path counting; BFS from every start |
+| Sun 1/4 | [ABC250C - Adjacent Swaps](https://atcoder.jp/contests/abc250/tasks/abc250_c) (517) | Check: [ABC209D - Collision](https://atcoder.jp/contests/abc209/tasks/abc209_d) (686) | Check: [ABC292D - Unicyclic Components](https://atcoder.jp/contests/abc292/tasks/abc292_d) (579) | Weekly check, technique not given |
+
+**Week 4 (Jan 5-11): bit search, counting, number theory, then mixed**
+
+Thursday and Friday are mixed days: four unseen D tasks from the earlier weeks' topics, technique not given.
+
+| Day | Warm-up (slot 1) | Topic task (slot 2) | Pair task (slot 3) | Technique |
+| --- | --- | --- | --- | --- |
+| Mon 1/5 | [ABC190C - Bowls and Dishes](https://atcoder.jp/contests/abc190/tasks/abc190_c) (472) | [ABC128C - Switches](https://atcoder.jp/contests/abc128/tasks/abc128_c) (805) | [ABC167C - Skill Up](https://atcoder.jp/contests/abc167/tasks/abc167_c) (595) | Bit search over subsets |
+| Tue 1/6 | LeetCode [62. Unique Paths](https://leetcode.com/problems/unique-paths/) | [ABC145D - Knight](https://atcoder.jp/contests/abc145/tasks/abc145_d) (1009) | [ABC156D - Bouquet](https://atcoder.jp/contests/abc156/tasks/abc156_d) (1014) | Combinations mod p, modular inverse |
+| Wed 1/7 | [ABC173C - H and V](https://atcoder.jp/contests/abc173/tasks/abc173_c) (653) | [ABC142D - Disjoint Set of Common Divisors](https://atcoder.jp/contests/abc142/tasks/abc142_d) (827) | [ABC052C - Factors of Factorial](https://atcoder.jp/contests/abc052/tasks/arc067_a) (967) | Prime factorization |
+| Thu 1/8 | LeetCode [146. LRU Cache](https://leetcode.com/problems/lru-cache/), a class-design task | [ABC161D - Lunlun Number](https://atcoder.jp/contests/abc161/tasks/abc161_d) (991) | [ABC204D - Cooking](https://atcoder.jp/contests/abc204/tasks/abc204_d) (832) | Mixed, technique not given |
+| Fri 1/9 | [ABC254C - K Swap](https://atcoder.jp/contests/abc254/tasks/abc254_c) (536) | [ABC188D - Snuke Prime](https://atcoder.jp/contests/abc188/tasks/abc188_d) (933) | [ABC170D - Not Divisible](https://atcoder.jp/contests/abc170/tasks/abc170_d) (1033) | Mixed, technique not given |
+| Sat 1/10 | LeetCode [78. Subsets](https://leetcode.com/problems/subsets/) | Clear every rewrite that is due | | |
+| Sun 1/11 | [ABC248C - Dice Sum](https://atcoder.jp/contests/abc248/tasks/abc248_c) (787) | Check: [ABC226D - Teleportation](https://atcoder.jp/contests/abc226/tasks/abc226_d) (706) | Check: [ABC255D - ±1 Operation 2](https://atcoder.jp/contests/abc255/tasks/abc255_d) (788) | Weekly check, technique not given |
+
+**Week 5 (Jan 12 to the test): timed sets and Git**
+
+A timed set is three chosen tasks solved in one 90-minute sitting, technique not given, to practise choosing the order and moving on. It is still problem practice, not a contest: upsolve whatever is left the next day in slot 3.
+
+| Day | Tasks | Note |
+| --- | --- | --- |
+| Mon 1/12 | Timed set: [ABC317C - Remembering the Days](https://atcoder.jp/contests/abc317/tasks/abc317_c) (604), [ABC301D - Bitmask](https://atcoder.jp/contests/abc301/tasks/abc301_d) (885), [ABC192E - Train](https://atcoder.jp/contests/abc192/tasks/abc192_e) (1135) | 90 minutes |
+| Tue 1/13 | Warm-up LeetCode [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/); [ABC179D - Leaping Tak](https://atcoder.jp/contests/abc179/tasks/abc179_d) (1251); upsolve Monday | |
+| Wed 1/14 | Warm-up [ABC198C - Compass Walking](https://atcoder.jp/contests/abc198/tasks/abc198_c) (413); [ABC216D - Pair of Balls](https://atcoder.jp/contests/abc216/tasks/abc216_d) (1039); one rewrite | |
+| Thu 1/15 | Timed set: [ABC113C - ID](https://atcoder.jp/contests/abc113/tasks/abc113_c) (878), [ABC320D - Relative Position](https://atcoder.jp/contests/abc320/tasks/abc320_d) (873), [ABC325E - Our clients, please wait a moment](https://atcoder.jp/contests/abc325/tasks/abc325_e) (1093) | 90 minutes |
+| Fri 1/16 | Warm-up LeetCode [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/); [ABC241D - Sequence Query](https://atcoder.jp/contests/abc241/tasks/abc241_d) (1177); upsolve Thursday | Git questions in the evening (below) |
+| Sat 1/17 | [ABC233D - Count Interval](https://atcoder.jp/contests/abc233/tasks/abc233_d) (726); [ABC249D - Index Trio](https://atcoder.jp/contests/abc249/tasks/abc249_d) (983); clear every rewrite still in the queue | |
+
+If the test comes earlier, move straight to the week 5 timed sets.
+
+Spare AtCoder warm-ups, easiest first, for a day whose warm-up has already been seen: [ABC096C - Grid Repainting 2](https://atcoder.jp/contests/abc096/tasks/abc096_c) (407), [ABC175C - Walking Takahashi](https://atcoder.jp/contests/abc175/tasks/abc175_c) (417), [ABC213C - Reorder Cards](https://atcoder.jp/contests/abc213/tasks/abc213_c) (481), [ABC253C - Max - Min Query](https://atcoder.jp/contests/abc253/tasks/abc253_c) (518), [ABC109C - Skip](https://atcoder.jp/contests/abc109/tasks/abc109_c) (542), [ABC169C - Multiplication 3](https://atcoder.jp/contests/abc169/tasks/abc169_c) (597), [ABC233C - Product](https://atcoder.jp/contests/abc233/tasks/abc233_c) (604), [ABC117C - Streamline](https://atcoder.jp/contests/abc117/tasks/abc117_c) (612), [ABC123C - Five Transportations](https://atcoder.jp/contests/abc123/tasks/abc123_c) (643), [ABC178C - Ubiquity](https://atcoder.jp/contests/abc178/tasks/abc178_c) (653), [ABC264C - Matrix Reducing](https://atcoder.jp/contests/abc264/tasks/abc264_c) (758).
+
+Spare topic or pair tasks, in order: [ABC160D - Line++](https://atcoder.jp/contests/abc160/tasks/abc160_d) (879, BFS from every vertex), [ABC079D - Wall](https://atcoder.jp/contests/abc079/tasks/abc079_d) (949, Floyd-Warshall), [ABC165C - Many Requirements](https://atcoder.jp/contests/abc165/tasks/abc165_c) (1136, DFS enumeration), [ABC315E - Prerequisites](https://atcoder.jp/contests/abc315/tasks/abc315_e) (921, DFS order), [ABC218D - Rectangles](https://atcoder.jp/contests/abc218/tasks/abc218_d) (715, set of points), [DP F - LCS](https://atcoder.jp/contests/dp/tasks/dp_f) (string DP).
+
+### Git knowledge (one evening in week 5)
+
+Gitlet already covered the object model. Review the real commands and be able to say what each one does to the commit graph, the index and the working tree: `merge` (fast-forward and three-way), `rebase`, `cherry-pick`, `reset --soft / --mixed / --hard`, `revert`, `stash`, `reflog`, and how to resolve a conflict.
+
+### Test-day rules
+
+- Read every problem first and start with the one you are sure of.
+- Before submitting, run the samples and one edge case of your own (smallest input, largest value).
+- Use `long long` when values can pass 2^31, and check the complexity against the constraints before coding.
+- Check in advance which C++ version and libraries Track offers; do not rely on the AtCoder Library.
+
+### After the test
+
+Record the result here, then resume the blue-rating plan from the "Next seven sessions" list in `notes/progress.md`.
 
 ## Four-week review
 
